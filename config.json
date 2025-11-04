@@ -1,0 +1,17 @@
+{
+  "pairs": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT"],
+  "binance_interval": "30m",
+  "interval_minutes": 30,
+  "history_limit": 300,
+  "risk": {"sl_atr_mult": 0.5, "tp_atr_mult": 1.5},
+  "signal": {
+    "rsi_min_long": 50.0, "rsi_max_long": 75.0,
+    "rsi_max_short": 50.0, "rsi_min_short": 25.0
+  },
+  "telegram": {
+    "enabled": true,
+    "bot_token": "8326809490:AAFqQO9oaMt6X1N2uRuKCX9VTd9F7PrdMzc",
+    "chat_id": "539513609"
+  },
+  "log_path": "crypto_signals_log.csv"
+}
